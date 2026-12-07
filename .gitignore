@@ -1,0 +1,4 @@
+# Source CVs and the unlinked CV page are kept locally only
+*.pdf
+cv.html
+.DS_Store

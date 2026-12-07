@@ -1,0 +1,138 @@
+// ----------------------------------------------------------------------------
+// Site content. Edit this file to update news and publications.
+// In author lists, "Mahjoub, O." is highlighted automatically; "*" = equal contribution.
+// ----------------------------------------------------------------------------
+
+const NEWS = [
+  { date: "Sep, 2026", text: "🎉 Two papers accepted at <b>NeurIPS 2026</b>: <a href='https://neurips.cc/virtual/2026/loc/sydney/poster/149906'>Coordinating RL Agents through Scalable Inference-Time Search</a> and <a href='https://arxiv.org/abs/2605.13554'>Contrastive PPO</a>." },
+  { date: "Apr, 2026", text: "🇿🇦 Moved to <b>Cape Town, South Africa</b> to continue my work at InstaDeep." },
+  { date: "2026", text: "📝 Serving as a reviewer for <b>NeurIPS 2026</b>." },
+  { date: "Sep, 2025", text: "🎉 Two papers accepted at <b>NeurIPS 2025</b>: <a href='https://arxiv.org/abs/2505.22151'>Oryx</a> and <a href='https://arxiv.org/abs/2505.21236'>Inference Strategies</a>, the latter as an <b>Oral</b> (top 1.5%)!" },
+  { date: "Jul, 2025", text: "🖼️ Presented <a href='https://arxiv.org/abs/2410.01706'>Sable</a> at <b>ICML 2025</b> in Vancouver (<a href='https://drive.google.com/file/d/1BhGtOqZMZ3P0LhGYSJgkjg_Y9cpijM6T/view?usp=sharing'>poster</a>, <a href='https://www.linkedin.com/posts/omayma-mahjoub_icml2025-deeplearningindaba2025-dli2025-ugcPost-7370903694646784001-hMy9/'>post</a>)." },
+  { date: "May, 2025", text: "🎉 Paper accepted at <b>ICML 2025</b>: <a href='https://arxiv.org/abs/2410.01706'>Sable: a Performant, Efficient and Scalable Sequence Model for MARL</a>." },
+  { date: "2025", text: "🤝 Joined the Program Committee of the <a href='https://deeplearningindaba.com/2025/'><b>Deep Learning Indaba 2025</b></a>." },
+  { date: "Dec, 2024", text: "🎉 Paper accepted at <b>AAMAS 2025</b>: <a href='https://arxiv.org/abs/2410.19382'>Multi-Agent Reinforcement Learning with Selective State-Space Models</a>." },
+  { date: "2024", text: "👩‍🏫 Led the Reinforcement Learning practical at the <b>Deep Learning Indaba 2024</b> (<a href='https://github.com/deep-learning-indaba/indaba-pracs-2024/tree/main/practicals/RL_2048'>code</a>)." },
+  { date: "2024", text: "🎓 Guest lecture on Multi-Agent RL at the <b>University of Michigan-Flint</b> (<a href='https://drive.google.com/file/d/12e1F3vQf0hpc4oge8eZ3dd9KmwgKVDrN/view?usp=sharing'>slides</a>, <a href='https://youtu.be/P1fvy96XUMM'>video</a>)." },
+  { date: "2024", text: "🎤 Presented our MARL ecosystem at the Autonomous Agents Research Group, MARL Seminar, Shocklab, ML Collective, <b>UMD</b>, <b>NYU</b> and <b>UCL</b> (<a href='https://www.youtube.com/watch?v=I8n7IH3FG7c&t=18s'>recording</a>)." },
+  { date: "Jun, 2024", text: "🚀 Promoted to <b>Research Engineer II</b> and relocated to <b>Kigali, Rwanda</b> to help establish InstaDeep's new office." },
+  { date: "Mar, 2024", text: "📺 Featured by <b>France 24</b> as one of the African women researchers in AI (<a href='https://www.youtube.com/watch?v=ABEqhSCBu0Y'>video</a>)." },
+  { date: "Feb, 2024", text: "🎤 Highlight talk at the <a href='https://xai4drl.github.io'><b>AAAI 2024</b> XAI for Deep RL workshop</a> on <a href='https://arxiv.org/abs/2312.08466'>efficiently quantifying individual agent importance</a>." },
+  { date: "Jan, 2024", text: "🎉 Paper accepted at <b>ICLR 2024</b>: <a href='https://arxiv.org/abs/2306.09884'>Jumanji: a Diverse Suite of Scalable RL Environments in JAX</a>." },
+  { date: "Dec, 2023", text: "🎉 Three papers accepted at the <b>AAAI 2024</b> Explainable RL workshop: <a href='https://arxiv.org/abs/2312.08466'>Agent Importance</a> (Highlight Paper), <a href='https://arxiv.org/abs/2312.08463'>Revisiting Evaluation in MARL</a> and <a href='https://arxiv.org/abs/2312.08468'>Diagnostics for MARL Training</a>." },
+  { date: "Dec, 2023", text: "🏆 Finished <b>5th of 105 teams</b> in the NeurIPS 2023 CityLearn Challenge, Control Track (<a href='https://www.aicrowd.com/challenges/neurips-2023-citylearn-challenge/problems/control-track-citylearn-challenge/leaderboards?challenge_round_id=1303'>leaderboard</a>)." },
+  { date: "Sep, 2023", text: "📰 Featured in <a href='https://www.lepoint.fr/high-tech-internet/intelligence-artificielle-ces-chercheuses-africaines-a-suivre-16-09-2023-2535626_47.php#11'><b>Le Point</b></a> as one of the African researchers in AI to follow." },
+  { date: "Sep, 2023", text: "👩‍🏫 At the <b>Deep Learning Indaba 2023</b>: delivered the Intro to RL practical (<a href='https://github.com/deep-learning-indaba/indaba-pracs-2023'>code</a>), presented a poster on agent importance, and gave an oral at the Trustworthy AI workshop on <a href='https://arxiv.org/abs/2312.08468'>diagnostics for MARL training</a>." },
+  { date: "Jun, 2023", text: "🎤 Talk at the <b>Computer Science PhD Symposium (CUPS)</b> on leading a publication at an AI conference (<a href='https://www.linkedin.com/feed/update/urn:li:activity:7071892475799306241'>post</a>)." },
+  { date: "May, 2023", text: "📺 Our collaborative research between Tunisian and South African teams was covered by <b>France 24</b> (<a href='https://www.youtube.com/watch?v=3KAsWq_h4u8&t=78s'>video</a>)." },
+  { date: "Apr, 2023", text: "🛠️ Led a workshop at <b>IndabaX Tunisia 2023</b>: Build Your Own RL Environment Using JAX (<a href='https://www.linkedin.com/posts/indabax-tunisia_indabaxtunisia2k23-pushingabrbeyondabrlimits-activity-7058485167421538304-vUD1'>post</a>, <a href='https://github.com/instadeepai/IndabaX-TN-2023-RL'>code</a>)." },
+  { date: "Dec, 2022", text: "🖼️ Presented our <a href='https://drive.google.com/file/d/1syJby8jqV23Zw1ibdkM1cPpWeFaib4SF/view?usp=sharing'>poster</a> on <a href='https://arxiv.org/abs/2209.10485'>standardised evaluation for cooperative MARL</a> at <b>NeurIPS 2022</b> in New Orleans." },
+  { date: "2022", text: "🎤 Talks at the Autonomous Agents Research Group and RAIL Lab on our NeurIPS 2022 paper (<a href='https://drive.google.com/file/d/1wNlwLkCDW0pDIPuGQdrTpsAmdLtdRksG/view?usp=sharing'>slides</a>)." },
+  { date: "Sep, 2022", text: "🎉 Paper accepted at <b>NeurIPS 2022</b>: <a href='https://arxiv.org/abs/2209.10485'>Towards a Standardised Performance Evaluation Protocol for Cooperative MARL</a>." },
+  { date: "Aug, 2022", text: "💼 Joined <b>InstaDeep</b> as a Research Engineer after graduating from ENSI." },
+  { date: "Feb, 2022", text: "👋 Started my research internship in the MARL team at <b>InstaDeep</b>, Tunis." },
+];
+
+const PUBLICATIONS = [
+  {
+    key: "rajaonarivonivelomanantsoa2026coordinating", year: 2026, badge: "NeurIPS", selected: true,
+    title: "Coordinating RL Agents through Scalable Inference-Time Search",
+    authors: "Rajaonarivonivelomanantsoa, D.*, Hidaoui, O.*, Shabe, R., De Nicola, N., Formanek, C., de Kock, R., Abramowitz, S., Mahjoub, O., Fokam, A., Du Toit, S., Osman, A., Singh, S., Mbou Sob, U., Brink, W., Pretorius, A., Chalumeau, F.",
+    venue: "Advances in Neural Information Processing Systems (NeurIPS)",
+    links: { Poster: "https://neurips.cc/virtual/2026/loc/sydney/poster/149906" },
+  },
+  {
+    key: "osman2026cppo", year: 2026, badge: "NeurIPS", selected: true,
+    title: "Self-Supervised On-Policy Reinforcement Learning via Contrastive Proximal Policy Optimisation",
+    authors: "Osman, A., Abramowitz, S., Bergh, M., Mbou Sob, U.A., de Kock, R.J., Mahjoub, O., et al.",
+    venue: "Advances in Neural Information Processing Systems (NeurIPS)",
+    note: "Also presented at the RLC 2026 Workshop on Reinforcement Learning Beyond Rewards (RLBRew)",
+    links: { arXiv: "https://arxiv.org/abs/2605.13554" },
+  },
+  {
+    key: "chalumeau2025breaking", year: 2025, badge: "NeurIPS", selected: true,
+    title: "Breaking the Performance Ceiling in Reinforcement Learning requires Inference Strategies",
+    authors: "Chalumeau, F.*, Rajaonarivonivelomanantsoa, D.*, de Kock, R.*, Formanek, C., Abramowitz, S., Mahjoub, O., Khlifi, W., Du Toit, S., Ben Nessir, L., Shabe, R., Fokam, A., Singh, S., Mbou Sob, U., Pretorius, A.",
+    venue: "Advances in Neural Information Processing Systems (NeurIPS)", award: "Oral, top 1.5% of accepted papers",
+    links: { arXiv: "https://arxiv.org/abs/2505.21236" },
+  },
+  {
+    key: "formanek2025oryx", year: 2025, badge: "NeurIPS", selected: true,
+    title: "Oryx: a Scalable Sequence Model for Many-Agent Coordination in Offline MARL",
+    authors: "Formanek, C., Mahjoub, O., Ben Nessir, L., Abramowitz, S., de Kock, R., Khlifi, W., Du Toit, S., Chalumeau, F., Rajaonarivonivelomanantsoa, D., Fokam, A., Singh, S., Mbou Sob, U., Pretorius, A.",
+    venue: "Advances in Neural Information Processing Systems (NeurIPS)",
+    links: { arXiv: "https://arxiv.org/abs/2505.22151" },
+  },
+  {
+    key: "mahjoub2025sable", year: 2025, badge: "ICML", selected: true,
+    title: "Sable: a Performant, Efficient and Scalable Sequence Model for MARL",
+    authors: "Mahjoub, O.*, Abramowitz, S.*, de Kock, R.*, Khlifi, W.*, Du Toit, S., Daniel, J., Ben Nessir, L., Beyers, L., Formanek, C., Clark, L., Pretorius, A.",
+    venue: "International Conference on Machine Learning (ICML)",
+    links: { arXiv: "https://arxiv.org/abs/2410.01706", Code: "https://github.com/instadeepai/Mava" },
+  },
+  {
+    key: "daniel2025mamba", year: 2025, badge: "AAMAS",
+    title: "Multi-Agent Reinforcement Learning with Selective State-Space Models",
+    authors: "Daniel, J., de Kock, R.J., Ben Nessir, L., Abramowitz, S., Mahjoub, O.*, et al.",
+    venue: "International Conference on Autonomous Agents and Multiagent Systems (AAMAS)",
+    links: { arXiv: "https://arxiv.org/abs/2410.19382" },
+  },
+  {
+    key: "bonnet2024jumanji", year: 2024, badge: "ICLR", selected: true,
+    title: "Jumanji: a Diverse Suite of Scalable Reinforcement Learning Environments in JAX",
+    authors: "Bonnet, C., Luo, D., Byrne, D., Surana, S., Coyette, V., Duckworth, P., Midgley, L.I., Kalloniatis, T., Abramowitz, S., Waters, C.N., Mahjoub, O., et al.",
+    venue: "International Conference on Learning Representations (ICLR)",
+    links: { arXiv: "https://arxiv.org/abs/2306.09884", Code: "https://github.com/instadeepai/jumanji" },
+  },
+  {
+    key: "gorsane2022towards", year: 2022, badge: "NeurIPS", selected: true,
+    title: "Towards a Standardised Performance Evaluation Protocol for Cooperative MARL",
+    authors: "Gorsane, R.*, Mahjoub, O.*, de Kock, R.J.*, Dubb, R., Singh, S., Pretorius, A.",
+    venue: "Advances in Neural Information Processing Systems (NeurIPS)",
+    links: { arXiv: "https://arxiv.org/abs/2209.10485", Code: "https://github.com/instadeepai/marl-eval" },
+  },
+  // ---- workshop papers ----
+  {
+    key: "mahjoub2023efficiently", year: 2024, badge: "AAAI WS", workshop: true, selected: true,
+    title: "Efficiently Quantifying Individual Agent Importance in Cooperative MARL",
+    authors: "Mahjoub, O.*, de Kock, R.J.*, Singh, S.*, Khlifi, W., Vall, A., Tessera, K., Pretorius, A.",
+    venue: "AAAI 2024 Explainable RL Workshop", award: "Highlight Paper",
+    links: { arXiv: "https://arxiv.org/abs/2312.08466" },
+  },
+  {
+    key: "singh2023much", year: 2024, badge: "AAAI WS", workshop: true,
+    title: "How much can change in a year? Revisiting Evaluation in Multi-Agent Reinforcement Learning",
+    authors: "Singh, S., Mahjoub, O., de Kock, R.J., Khlifi, W., Vall, A., Tessera, K., Pretorius, A.",
+    venue: "AAAI 2024 Explainable RL Workshop",
+    links: { arXiv: "https://arxiv.org/abs/2312.08463" },
+  },
+  {
+    key: "khlifi2023diagnostics", year: 2024, badge: "AAAI WS", workshop: true,
+    title: "On Diagnostics for Understanding Agent Training Behaviour in Cooperative MARL",
+    authors: "Khlifi, W., Singh, S., Mahjoub, O., et al.",
+    venue: "AAAI 2024 Explainable RL Workshop",
+    links: { arXiv: "https://arxiv.org/abs/2312.08468" },
+  },
+  {
+    key: "tessera2023generalisable", year: 2023, badge: "NeurIPS WS", workshop: true,
+    title: "Generalisable Agents for Neural Network Optimisation",
+    authors: "Tessera, K., Tilbury, C.*, Abramowitz, S.*, de Kock, R.J., Mahjoub, O., et al.",
+    venue: "NeurIPS 2023 Optimization for Machine Learning Workshop",
+    links: { arXiv: "https://arxiv.org/abs/2311.18598" },
+  },
+  {
+    key: "mahfoudhi2023human", year: 2023, badge: "NeurIPS WS", workshop: true,
+    title: "From Human to Agents: Reinventing Team Dynamics and Leadership in Multi-Agent RL",
+    authors: "Mahfoudhi, O., Afli, J., Mahjoub, O., Krichen, S., Cheikh Rouhou, A.",
+    venue: "NeurIPS 2023 Affinity Group Workshop (Short Paper)",
+    links: {},
+  },
+  // ---- technical reports ----
+  {
+    key: "dekock2023mava", year: 2023, badge: "Tech Report", workshop: true,
+    title: "Mava: a research library for distributed multi-agent reinforcement learning in JAX",
+    authors: "de Kock, R.*, Mahjoub, O.*, Abramowitz, S.*, et al.",
+    venue: "Mava Technical Report",
+    links: { arXiv: "https://arxiv.org/abs/2107.01460", Code: "https://github.com/instadeepai/Mava" },
+  },
+];
