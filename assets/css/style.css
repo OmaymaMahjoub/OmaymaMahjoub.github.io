@@ -82,7 +82,7 @@ html[data-theme="dark"] h2.year { color: rgba(255,255,255,0.25); }
 
 /* ---------- profile ---------- */
 .profile { float: right; width: 30%; max-width: 260px; margin: 0 0 1rem 1.5rem; text-align: center; }
-.profile img { width: 100%; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.profile img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 .profile .more-info { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; line-height: 1.4; }
 .bio p { margin: 0 0 1rem; text-align: justify; }
 .clearfix::after { content: ""; display: block; clear: both; }
