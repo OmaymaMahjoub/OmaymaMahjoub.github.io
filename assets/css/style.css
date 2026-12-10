@@ -90,6 +90,8 @@ html[data-theme="dark"] h2.year { color: rgba(255,255,255,0.25); }
 .social { text-align: center; margin: 2rem 0 0; font-size: 2rem; }
 .social a { color: var(--text); margin: 0 0.4rem; }
 .social a:hover { color: var(--accent); text-decoration: none; }
+.profile-social { margin: 0.8rem 0 0; font-size: 1.5rem; }
+.profile-social a { margin: 0 0.3rem; }
 .contact-note { text-align: center; color: var(--muted); font-size: 0.95rem; margin-top: 0.5rem; }
 
 /* ---------- news ---------- */
