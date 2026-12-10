@@ -18,6 +18,7 @@ const PAGES = [
   { href: "index.html", label: "about" },
   { href: "publications.html", label: "publications" },
   { href: "repositories.html", label: "repositories" },
+  { href: "cv.html", label: "cv" },
 ];
 
 function renderChrome() {

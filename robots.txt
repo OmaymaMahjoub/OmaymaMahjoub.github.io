@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /cv.html
 
 Sitemap: https://omaymamahjoub.github.io/sitemap.xml

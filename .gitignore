@@ -1,4 +1,3 @@
-# Source CVs and the unlinked CV page are kept locally only
-*.pdf
-cv.html
+# Source CV copies in the project root stay local; the published CV is assets/pdf/
+/*.pdf
 .DS_Store

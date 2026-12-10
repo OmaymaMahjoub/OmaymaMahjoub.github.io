@@ -54,28 +54,28 @@ const PUBLICATIONS = [
     title: "Breaking the Performance Ceiling in Reinforcement Learning requires Inference Strategies",
     authors: "Chalumeau, F.*, Rajaonarivonivelomanantsoa, D.*, de Kock, R.*, Formanek, C., Abramowitz, S., Mahjoub, O., Khlifi, W., Du Toit, S., Ben Nessir, L., Shabe, R., Fokam, A., Singh, S., Mbou Sob, U., Pretorius, A.",
     venue: "Advances in Neural Information Processing Systems (NeurIPS)", award: "Oral, top 1.5% of accepted papers",
-    links: { arXiv: "https://arxiv.org/abs/2505.21236" },
+    links: { arXiv: "https://arxiv.org/abs/2505.21236", Website: "https://sites.google.com/view/inference-strategies-rl" },
   },
   {
     key: "formanek2025oryx", year: 2025, badge: "NeurIPS", selected: true,
     title: "Oryx: a Scalable Sequence Model for Many-Agent Coordination in Offline MARL",
     authors: "Formanek, C., Mahjoub, O., Ben Nessir, L., Abramowitz, S., de Kock, R., Khlifi, W., Du Toit, S., Chalumeau, F., Rajaonarivonivelomanantsoa, D., Fokam, A., Singh, S., Mbou Sob, U., Pretorius, A.",
     venue: "Advances in Neural Information Processing Systems (NeurIPS)",
-    links: { arXiv: "https://arxiv.org/abs/2505.22151" },
+    links: { arXiv: "https://arxiv.org/abs/2505.22151", Website: "https://instadeepai.github.io/og-marl/research/oryx" },
   },
   {
     key: "mahjoub2025sable", year: 2025, badge: "ICML", selected: true,
     title: "Sable: a Performant, Efficient and Scalable Sequence Model for MARL",
     authors: "Mahjoub, O.*, Abramowitz, S.*, de Kock, R.*, Khlifi, W.*, Du Toit, S., Daniel, J., Ben Nessir, L., Beyers, L., Formanek, C., Clark, L., Pretorius, A.",
     venue: "International Conference on Machine Learning (ICML)",
-    links: { arXiv: "https://arxiv.org/abs/2410.01706", Code: "https://github.com/instadeepai/Mava" },
+    links: { arXiv: "https://arxiv.org/abs/2410.01706", Website: "https://sites.google.com/view/sable-marl", Code: "https://github.com/instadeepai/Mava", Poster: "https://drive.google.com/file/d/1BhGtOqZMZ3P0LhGYSJgkjg_Y9cpijM6T/view?usp=sharing" },
   },
   {
     key: "daniel2025mamba", year: 2025, badge: "AAMAS",
     title: "Multi-Agent Reinforcement Learning with Selective State-Space Models",
     authors: "Daniel, J., de Kock, R.J., Ben Nessir, L., Abramowitz, S., Mahjoub, O.*, et al.",
     venue: "International Conference on Autonomous Agents and Multiagent Systems (AAMAS)",
-    links: { arXiv: "https://arxiv.org/abs/2410.19382" },
+    links: { arXiv: "https://arxiv.org/abs/2410.19382", Website: "https://sites.google.com/view/multi-agent-mamba" },
   },
   {
     key: "bonnet2024jumanji", year: 2024, badge: "ICLR", selected: true,
@@ -89,7 +89,7 @@ const PUBLICATIONS = [
     title: "Towards a Standardised Performance Evaluation Protocol for Cooperative MARL",
     authors: "Gorsane, R.*, Mahjoub, O.*, de Kock, R.J.*, Dubb, R., Singh, S., Pretorius, A.",
     venue: "Advances in Neural Information Processing Systems (NeurIPS)",
-    links: { arXiv: "https://arxiv.org/abs/2209.10485", Code: "https://github.com/instadeepai/marl-eval" },
+    links: { arXiv: "https://arxiv.org/abs/2209.10485", Code: "https://github.com/instadeepai/marl-eval", Poster: "https://drive.google.com/file/d/1syJby8jqV23Zw1ibdkM1cPpWeFaib4SF/view?usp=sharing", Slides: "https://drive.google.com/file/d/1wNlwLkCDW0pDIPuGQdrTpsAmdLtdRksG/view?usp=sharing" },
   },
   // ---- workshop papers ----
   {
@@ -97,7 +97,7 @@ const PUBLICATIONS = [
     title: "Efficiently Quantifying Individual Agent Importance in Cooperative MARL",
     authors: "Mahjoub, O.*, de Kock, R.J.*, Singh, S.*, Khlifi, W., Vall, A., Tessera, K., Pretorius, A.",
     venue: "AAAI 2024 Explainable RL Workshop", award: "Highlight Paper",
-    links: { arXiv: "https://arxiv.org/abs/2312.08466" },
+    links: { arXiv: "https://arxiv.org/abs/2312.08466", Workshop: "https://xai4drl.github.io" },
   },
   {
     key: "singh2023much", year: 2024, badge: "AAAI WS", workshop: true,

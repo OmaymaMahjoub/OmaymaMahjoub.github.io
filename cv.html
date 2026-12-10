@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cv | Omayma Mahjoub</title>
+  <link rel="icon" href="assets/img/profile.jpg">
+  <link rel="canonical" href="https://omaymamahjoub.github.io/cv.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Roboto+Slab:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <main class="container">
+    <h1 class="page-title">cv
+      <a class="cv-download" href="assets/pdf/Omayma_Mahjoub_CV.pdf" target="_blank" title="Download PDF"><i class="fa-solid fa-file-pdf"></i></a>
+    </h1>
+    <p class="page-desc">
+      Research Engineer with 4.5+ years of experience in reinforcement learning (RL) and multi-agent RL (MARL), building
+      high-performance JAX systems across GPUs and TPUs. Research spans large-scale multi-agent coordination,
+      sequence-model policies, offline RL and inference-time search, with 8 conference publications across NeurIPS
+      (including an Oral), ICML, ICLR and AAMAS.
+    </p>
+
+    <section class="cv-section">
+      <h3>Experience</h3>
+      <div class="cv-item">
+        <div class="cv-date"><span>2022.08 – Present</span></div>
+        <div class="cv-body">
+          <div class="role">Research Engineer II</div>
+          <div class="where">InstaDeep Ltd · Research Engineer (Aug 2022 – Jun 2024), promoted to Research Engineer II · Tunis (2022–24) · Kigali (2024–26) · Cape Town (2026–)</div>
+          <ul>
+            <li><b>Industrial-scale RL (<a href="https://deeppcb.com/" target="_blank" rel="noopener">DeepPCB</a>):</b> bringing the team's MARL research into InstaDeep's DeepPCB product for automated PCB routing, co-designing the algorithm and the multi-device training pipeline so training scales to many coordinating agents on real industrial boards.</li>
+            <li><b>Sable, scalable sequence models (ICML 2025):</b> co-led the design of a retention-based (linear-attention) policy architecture that outperformed the previous state of the art on <b>34 of 45 tasks</b> across six environments, with memory usage that grows linearly as agents are added.</li>
+            <li><b>Distributed RL infrastructure (<a href="https://github.com/instadeepai/Mava" target="_blank" rel="noopener">Mava</a>):</b> co-led development of Mava and its distributed training architectures, Anakin (JIT-compiled, on-device JAX rollouts and updates across GPU/TPU cores) and Sebulba (decoupled actor–learner), delivering <b>up to 10× faster training</b> than PyTorch-based libraries.</li>
+            <li><b>Offline RL and inference-time search (NeurIPS 2025):</b> co-authored two papers built on Sable: Oryx, which extends it to offline MARL and achieves state-of-the-art performance on <b>over 80% of 65 datasets</b>, and an <b>Oral</b> (top 1.5%) on inference-time search strategies for complex RL problems.</li>
+            <li><b>Leadership:</b> helped establish InstaDeep's Kigali office and mentored <b>5+ interns and junior engineers</b>.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-date"><span>2022.02 – 2022.07</span></div>
+        <div class="cv-body">
+          <div class="role">Research Engineer Intern</div>
+          <div class="where">InstaDeep Ltd · Tunis, Tunisia</div>
+          <ul>
+            <li>Co-first author of a standardised evaluation protocol for cooperative MARL (<b>NeurIPS 2022</b>), and built the open-source <a href="https://github.com/instadeepai/marl-eval" target="_blank" rel="noopener">marl-eval</a> library that implements it.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-date"><span>2021.07 – 2021.08</span></div>
+        <div class="cv-body">
+          <div class="role">Deep Computer Vision Intern</div>
+          <div class="where">Orthlane · Paris, France (Remote)</div>
+          <ul>
+            <li>Built and deployed medical-imaging models (classification, detection, GANs) and their data pipeline (TensorFlow, OpenCV).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h3>Education</h3>
+      <div class="cv-item">
+        <div class="cv-date"><span>2019 – 2022</span></div>
+        <div class="cv-body">
+          <div class="role">Engineering Degree in Computer Science</div>
+          <div class="where">ENSI · Manouba, Tunisia</div>
+        </div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-date"><span>2017 – 2019</span></div>
+        <div class="cv-body">
+          <div class="role">Preparatory Classes in Mathematics and Physics</div>
+          <div class="where">IPEIEM · El Manar, Tunisia</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h3>Publications</h3>
+      <p style="margin:0">8 conference papers at NeurIPS (including an Oral), ICML, ICLR and AAMAS, plus workshop papers. See the
+        <a href="publications.html">publications</a> page or <a href="https://scholar.google.com/citations?user=D6mpzRMAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+    </section>
+
+    <section class="cv-section">
+      <h3>Open Source</h3>
+      <div class="cv-item"><div class="cv-date"><span>900+ ★</span></div><div class="cv-body"><a href="https://github.com/instadeepai/Mava" target="_blank" rel="noopener"><b>Mava</b></a>: JAX framework for fast, distributed multi-agent RL research. Core developer and co-lead.</div></div>
+      <div class="cv-item"><div class="cv-date"><span>800+ ★</span></div><div class="cv-body"><a href="https://github.com/instadeepai/jumanji" target="_blank" rel="noopener"><b>Jumanji</b></a>: suite of hardware-accelerated RL environments in JAX (ICLR 2024). Contributor.</div></div>
+      <div class="cv-item"><div class="cv-date"><span>80+ ★</span></div><div class="cv-body"><a href="https://github.com/instadeepai/marl-eval" target="_blank" rel="noopener"><b>marl-eval</b></a>: tooling for statistically robust MARL evaluation (NeurIPS 2022). Creator.</div></div>
+      <div class="cv-item"><div class="cv-date"><span>200+ ★</span></div><div class="cv-body"><b>Deep Learning Indaba Practicals</b> (<a href="https://github.com/deep-learning-indaba/indaba-pracs-2023" target="_blank" rel="noopener">2023</a>, <a href="https://github.com/deep-learning-indaba/indaba-pracs-2024" target="_blank" rel="noopener">2024</a>): hands-on ML tutorials. Led the RL practicals.</div></div>
+    </section>
+
+    <section class="cv-section">
+      <h3>Selected Talks</h3>
+      <div class="cv-item"><div class="cv-date"><span>2025</span></div><div class="cv-body">Poster, “Sable: a Performant, Efficient and Scalable Sequence Model for MARL” (<a href="https://drive.google.com/file/d/1BhGtOqZMZ3P0LhGYSJgkjg_Y9cpijM6T/view?usp=sharing" target="_blank" rel="noopener">poster</a>). ICML 2025.</div></div>
+      <div class="cv-item"><div class="cv-date"><span>2024</span></div><div class="cv-body">Invited talks, “Building a Multi-Agent RL Research Ecosystem” (<a href="https://www.youtube.com/watch?v=I8n7IH3FG7c" target="_blank" rel="noopener">recording</a>). UCL, NYU, University of Maryland, ML Collective, Shocklab, MARL Seminar.</div></div>
+      <div class="cv-item"><div class="cv-date"><span>2024</span></div><div class="cv-body">Guest lecture, “Multi-Agent Reinforcement Learning” (<a href="https://drive.google.com/file/d/12e1F3vQf0hpc4oge8eZ3dd9KmwgKVDrN/view?usp=sharing" target="_blank" rel="noopener">slides</a>, <a href="https://youtu.be/P1fvy96XUMM" target="_blank" rel="noopener">video</a>). University of Michigan-Flint.</div></div>
+      <div class="cv-item"><div class="cv-date"><span>2024</span></div><div class="cv-body">Highlight talk, “Efficiently Quantifying Individual Agent Importance in Cooperative MARL” (<a href="https://xai4drl.github.io" target="_blank" rel="noopener">website</a>). AAAI 2024 XAI for Deep RL Workshop.</div></div>
+      <div class="cv-item"><div class="cv-date"><span>2022</span></div><div class="cv-body">Talks and poster, “Towards a Standardised Performance Evaluation Protocol for Cooperative MARL” (<a href="https://drive.google.com/file/d/1wNlwLkCDW0pDIPuGQdrTpsAmdLtdRksG/view?usp=sharing" target="_blank" rel="noopener">slides</a>, <a href="https://drive.google.com/file/d/1syJby8jqV23Zw1ibdkM1cPpWeFaib4SF/view?usp=sharing" target="_blank" rel="noopener">poster</a>). Autonomous Agents Research Group, RAIL Lab, NeurIPS 2022.</div></div>
+    </section>
+
+    <section class="cv-section">
+      <h3>Service &amp; Teaching</h3>
+      <div class="cv-item"><div class="cv-date"><span>Reviewing</span></div><div class="cv-body">NeurIPS reviewer (2026); Deep Learning Indaba Program Committee (2025).</div></div>
+      <div class="cv-item"><div class="cv-date"><span>Teaching</span></div><div class="cv-body">RL practical lead (<a href="https://github.com/deep-learning-indaba/indaba-pracs-2024/tree/main/practicals/RL_2048" target="_blank" rel="noopener">2024</a>) and Introduction to RL practical (<a href="https://github.com/deep-learning-indaba/indaba-pracs-2023" target="_blank" rel="noopener">2023</a>), Deep Learning Indaba; workshop lead, “Build Your Own RL Environment Using JAX”, IndabaX Tunisia (<a href="https://github.com/instadeepai/IndabaX-TN-2023-RL" target="_blank" rel="noopener">2023</a>).</div></div>
+    </section>
+
+    <section class="cv-section">
+      <h3>Awards &amp; Recognition</h3>
+      <div class="cv-item"><div class="cv-date"><span>2023</span></div><div class="cv-body">5th of 105 teams, NeurIPS 2023 CityLearn Challenge, Control Track: RL and reward shaping for smart-grid energy management (<a href="https://www.aicrowd.com/challenges/neurips-2023-citylearn-challenge/problems/control-track-citylearn-challenge/leaderboards?challenge_round_id=1303" target="_blank" rel="noopener">leaderboard</a>).</div></div>
+      <div class="cv-item"><div class="cv-date"><span>2023</span></div><div class="cv-body">Recognised among African women researchers in AI by France 24 (<a href="https://www.youtube.com/watch?v=3KAsWq_h4u8" target="_blank" rel="noopener">2023 video</a>, <a href="https://www.youtube.com/watch?v=ABEqhSCBu0Y" target="_blank" rel="noopener">2024 video</a>) and Le Point (<a href="https://www.lepoint.fr/high-tech-internet/intelligence-artificielle-ces-chercheuses-africaines-a-suivre-16-09-2023-2535626_47.php" target="_blank" rel="noopener">article</a>), including coverage of the first NeurIPS paper with an African female lead author based in Africa (<a href="https://arxiv.org/abs/2209.10485" target="_blank" rel="noopener">paper</a>).</div></div>
+      <div class="cv-item"><div class="cv-date"><span>2023</span></div><div class="cv-body">Featured in the documentary “Cape to Carthage” on the team's road to NeurIPS 2022 (<a href="https://decisiveagents.com/capetocarthage/" target="_blank" rel="noopener">article</a>, <a href="https://www.facebook.com/watch/?v=1774703599702443" target="_blank" rel="noopener">trailer</a>).</div></div>
+    </section>
+
+    <section class="cv-section">
+      <h3>Skills</h3>
+      <dl class="skills">
+        <dt>RL &amp; Research</dt><dd>Multi-agent RL, on-policy RL (PPO-family), offline RL, policy distillation, ensembling, inference-time search and optimization (CMA-ES, Go-Explore), sequence-model policies (Transformers, Retentive Networks, Mamba/SSMs), environment and benchmark design, evaluation methodology.</dd>
+        <dt>Programming &amp; Frameworks</dt><dd>Python, C/C++, JAX (Flax, Optax, Distrax), TensorFlow, Ray, Hydra, NumPy.</dd>
+        <dt>Systems &amp; Performance</dt><dd>Multi-device GPU/TPU training, distributed and multi-threaded actor–learner systems, NUMA-aware CPU pinning, profiling, memory optimization.</dd>
+        <dt>Languages</dt><dd>Arabic (native), English (C1), French (B2)</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+</body>
+</html>
